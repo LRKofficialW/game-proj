@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Задание 8 — работа с DOM</title>
+  <link rel="stylesheet" href="hw-8.css">
+  <script src="hw-8.js" defer></script>
+</head>
+<body class="exercise-page">
+  <header class="exercise-page__header">
+    <p class="exercise-page__eyebrow">Домашняя работа</p>
+    <h1 class="exercise-page__title">Работа с DOM</h1>
+    <a class="exercise-page__back" href="index.html">Вернуться к мини-играм</a>
+  </header>
+
+  <main class="exercise-list">
+    <section class="exercise-card">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Скрыть и показать заголовок</h2>
+        <h1 class="exercise-card__sample" id="toggle-heading">Этот заголовок можно скрыть</h1>
+      </div>
+      <button class="exercise-card__button" id="toggle-button" type="button" aria-controls="toggle-heading" aria-expanded="true">Скрыть</button>
+    </section>
+
+    <section class="exercise-card">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Изменить цвет текста</h2>
+        <p class="exercise-card__description" id="color-text">Нажми кнопку, чтобы сделать этот текст синим.</p>
+      </div>
+      <button class="exercise-card__button" id="color-button" type="button">Изменить цвет</button>
+    </section>
+
+    <section class="exercise-card">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Обновить заголовок</h2>
+        <h1 class="exercise-card__sample" id="greeting">Заголовок до нажатия</h1>
+      </div>
+      <button class="exercise-card__button" id="greeting-button" type="button">Изменить текст</button>
+    </section>
+
+    <section class="exercise-card" id="description-set">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Изменить тексты по классу</h2>
+        <p class="exercise-card__description description">Первое описание</p>
+        <p class="exercise-card__description description">Второе описание</p>
+      </div>
+      <p class="exercise-card__result">После загрузки оба абзаца обновляются.</p>
+    </section>
+
+    <section class="exercise-card" id="paragraph-set">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Выбрать только нужные абзацы</h2>
+        <p class="exercise-card__description description">Этот текст обновится.</p>
+        <p class="exercise-card__description note">Этот текст останется прежним.</p>
+        <p class="exercise-card__description description">И этот текст тоже обновится.</p>
+      </div>
+      <p class="exercise-card__result">Для изменения выбраны абзацы с классом description.</p>
+    </section>
+
+    <section class="exercise-card">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Добавить абзац</h2>
+        <p class="exercise-card__description">Новый абзац появится внизу страницы.</p>
+      </div>
+      <button class="exercise-card__button" id="add-button" type="button">Добавить элемент</button>
+    </section>
+
+    <section class="exercise-card" id="remove-set">
+      <div class="exercise-card__copy">
+        <h2 class="exercise-card__heading">Удалить первый абзац</h2>
+        <p class="exercise-card__description description">Первый абзац можно удалить.</p>
+        <p class="exercise-card__description note">Этот абзац не удаляется.</p>
+        <p class="exercise-card__description description">Второй абзац останется.</p>
+      </div>
+      <button class="exercise-card__button" id="remove-button" type="button">Удалить элемент</button>
+    </section>
+  </main>
+</body>
+</html>

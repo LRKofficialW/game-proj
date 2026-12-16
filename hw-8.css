@@ -1,0 +1,38 @@
+:root {
+  --page-ink: #202027;
+  --page-paper: #fff;
+  --page-lime: #e1ff8f;
+  --page-muted: #66636d;
+}
+
+* { box-sizing: border-box; }
+body { max-width: 1080px; margin: 0 auto; padding: 32px 16px 56px; background: var(--page-ink); color: var(--page-ink); font: 16px/1.5 Montserrat, Arial, sans-serif; }
+h1, h2, p { margin: 0; }
+.exercise-page__header { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: end; margin-bottom: 24px; color: var(--page-lime); }
+.exercise-page__eyebrow { grid-column: 1 / -1; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.exercise-page__title { color: var(--page-paper); font-size: clamp(32px, 5vw, 48px); line-height: 1.15; }
+.exercise-page__back { color: var(--page-lime); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.exercise-list { overflow: hidden; border-radius: 24px; background: var(--page-paper); }
+.exercise-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 210px); align-items: center; gap: 20px; padding: 22px 26px; }
+.exercise-card + .exercise-card { border-top: 1px solid #e8e7eb; }
+.exercise-card__copy { min-width: 0; }
+.exercise-card__heading { margin-bottom: 10px; font-size: 18px; line-height: 1.3; }
+.exercise-card__sample { font-size: 23px; line-height: 1.3; }
+.exercise-card__description, .description, .note { margin-top: 6px; }
+.exercise-card__result { color: var(--page-muted); }
+.exercise-card__button { min-height: 44px; padding: 10px 16px; border: 0; border-radius: 28px; background: var(--page-ink); color: var(--page-paper); font: inherit; font-weight: 700; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; }
+.exercise-card__button:hover, .exercise-card__button:focus-visible { background: var(--page-lime); color: var(--page-ink); }
+.exercise-card__button:focus-visible, .exercise-page__back:focus-visible { outline: 2px solid #7d68d8; outline-offset: 3px; }
+.exercise-card__button:disabled { opacity: .5; cursor: default; }
+.note { color: var(--page-muted); }
+.added-paragraph { margin-top: 14px; padding: 14px 20px; border-radius: 16px; background: var(--page-lime); }
+
+@media (max-width: 640px) {
+  body { padding: 24px 12px 40px; }
+  .exercise-page__header { grid-template-columns: 1fr; gap: 12px; }
+  .exercise-page__back { justify-self: start; }
+  .exercise-list { border-radius: 18px; }
+  .exercise-card { grid-template-columns: 1fr; gap: 14px; padding: 20px; }
+  .exercise-card__button { width: 100%; }
+  .exercise-card__result { font-size: 14px; }
+}
