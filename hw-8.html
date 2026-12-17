@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HW-8 — переделка работа с DOM, акуна матата</title>
+</head>
+<body>
+
+  <!-- 1 - таск один -->
+  <div>
+    <h1 class="heading">Этот заголовок можно скрыть</h1>
+    <button class="hide-button">Скрыть</button>
+  </div>
+
+  <!-- 2 - таск два  -->
+  <div>
+    <p class="color-text">Этот текст станет синим.</p>
+    <button class="color-button">Изменить цвет</button>
+  </div>
+
+  <!-- 3 - таск три -->
+  <div>
+    <h1 class="greeting">Текст до нажатия</h1>
+    <button class="text-button">Изменить текст</button>
+  </div>
+
+  <!-- 4 - таск четыре -->
+  <div class="first-description-task">
+    <p class="description">Первое описание</p>
+    <p class="description">Второе описание</p>
+  </div>
+
+  <!-- 5 - Таск пять -->
+  <div class="second-description-task">
+    <p class="description">Этот текст изменится.</p>
+    <p>Этот текст останется прежним.</p>
+    <p class="description">И этот текст тоже изменится.</p>
+  </div>
+
+  <!-- 6 -Таск шестое -->
+  <div>
+    <h2>6. Добавление нового элемента</h2>
+    <button class="add-button">Добавить элемент</button>
+  </div>
+
+  <!-- 7 - Таск севен-->
+  <div class="remove-task">
+    <p class="description">Этот абзац можно удалить.</p>
+    <p>Этот останется.</p>
+    <p class="description">И тут тоже останется.</p>
+    <button class="remove-button">Удалить элемент</button>
+  </div>
+
+  <script>
+    // Задание 1: скрываем и показываем заголовок
+    const heading = document.querySelector(".heading");
+    const hideButton = document.querySelector(".hide-button");
+
+    hideButton.addEventListener("click", function() {
+      if (heading.style.display === "none") {
+        heading.style.display = "block";
+        hideButton.textContent = "Скрыть";
+      } else {
+        heading.style.display = "none";
+        hideButton.textContent = "Показать";
+      }
+    });
+
+    // Задание 2: меняем цвет текста на синий
+    const colorText = document.querySelector(".color-text");
+    const colorButton = document.querySelector(".color-button");
+
+    colorButton.addEventListener("click", function() {
+      colorText.style.color = "blue";
+    });
+
+    // Задание 3: меняем текст заголовка
+    const greeting = document.querySelector(".greeting");
+    const textButton = document.querySelector(".text-button");
+
+    textButton.addEventListener("click", function() {
+      greeting.textContent = "Привет, мир!";
+    });
+
+    // Задание 4: меняем текст элементов с классом description
+    const firstDescriptions = document.querySelectorAll(".first-description-task .description");
+
+    firstDescriptions.forEach(function(description) {
+      description.textContent = "Измененный текст";
+    });
+
+    // Задание 5: находим абзацы с классом description и меняем их текст
+    const secondDescriptions = document.querySelectorAll(".second-description-task .description");
+
+    secondDescriptions.forEach(function(description) {
+      description.textContent = "Новый текст";
+    });
+
+    // Задание 6: создаём и добавляем новый абзац
+    const addButton = document.querySelector(".add-button");
+
+    addButton.addEventListener("click", function() {
+      const newParagraph = document.createElement("p");
+      newParagraph.textContent = "Новый абзац";
+      document.body.appendChild(newParagraph);
+    });
+
+    // Задание 7: удаляем первый абзац с классом description
+    const removeButton = document.querySelector(".remove-button");
+
+    removeButton.addEventListener("click", function() {
+      const paragraph = document.querySelector(".remove-task .description");
+
+      if (paragraph !== null) {
+        paragraph.remove();
+      }
+    });
+  </script>
+</body>
+</html>

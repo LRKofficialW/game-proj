@@ -1,107 +1,173 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Небольшая коллекция простых браузерных игр.">
-  <title>Играем вместе — мини-игры</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Сайт мини-игр</title>
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-  <main>
-    <section class="welcome" aria-labelledby="welcome-title">
-      <div class="welcome__inner">
-        <h1 class="welcome__title" id="welcome-title">Добро пожаловать<br> на мой сайт мини-игр</h1>
-        <p class="welcome__text">Тебе предстоит пройти несколько увлекательных игр.<br>Если готов, нажимай <strong>«Поехали!»</strong> и <strong>приступай</strong>.</p>
-        <a class="welcome__button" href="#mini-games">Поехали!</a>
-      </div>
-      <span class="welcome__decoration welcome__decoration--one" aria-hidden="true">✳</span>
-      <span class="welcome__decoration welcome__decoration--two" aria-hidden="true">✦</span>
-      <span class="welcome__decoration welcome__decoration--three" aria-hidden="true">●</span>
-    </section>
 
-    <section class="about" id="about-games" aria-labelledby="about-title">
-      <div class="about__inner">
-        <h2 class="about__title" id="about-title">Об играх</h2>
-        <p class="about__text">В моей коллекции представлено 6 игр на разные темы.<br>Игры несложные — в них может поиграть каждый.<br>Все игры доступны для пользования.</p>
+    <main class="main">
 
-        <ol class="about__list">
-          <li class="about__item">
-            <a class="game-link" href="#game-number">
-              <img class="game-link__image" src="assets/number-game.png" width="378" height="314" alt="Иллюстрация к игре «Угадай число»">
-              <div class="game-link__info"><span class="game-link__label">Игра № 1</span><h3 class="game-link__title">Угадай число</h3></div>
-            </a>
-          </li>
-          <li class="about__item">
-            <a class="game-link" href="#game-math">
-              <img class="game-link__image" src="assets/math-game.png" width="378" height="314" alt="Иллюстрация к игре «Простая арифметика»">
-              <div class="game-link__info"><span class="game-link__label">Игра № 2</span><h3 class="game-link__title">Простая<br> арифметика</h3></div>
-            </a>
-          </li>
-          <li class="about__item">
-            <a class="game-link" href="#game-reverse">
-              <img class="game-link__image" src="assets/word-flip.png" width="378" height="314" alt="Иллюстрация к игре «Переверни текст»">
-              <div class="game-link__info"><span class="game-link__label">Игра № 3</span><h3 class="game-link__title">Переверни текст</h3></div>
-            </a>
-          </li>
-          <li class="about__item about__item--lower">
-            <a class="game-link" href="#game-hands">
-              <img class="game-link__image" src="assets/hand-game.png" width="378" height="314" alt="Иллюстрация к игре «Камень, ножницы, бумага»">
-              <div class="game-link__info"><span class="game-link__label">Игра № 4</span><h3 class="game-link__title">Камень,<br> ножницы,<br> бумага</h3></div>
-            </a>
-          </li>
-          <li class="about__item about__item--lower">
-            <a class="game-link" href="#game-quiz">
-              <img class="game-link__image" src="assets/quick-quiz.png" width="378" height="314" alt="Иллюстрация к игре «Простая викторина»">
-              <div class="game-link__info"><span class="game-link__label">Игра № 5</span><h3 class="game-link__title">Простая<br> викторина</h3></div>
-            </a>
-          </li>
-          <li class="about__item about__item--lower">
-            <a class="game-link" href="#game-color">
-              <img class="game-link__image" src="assets/color-game.png" width="378" height="314" alt="Иллюстрация к игре «Генератор случайных цветов»">
-              <div class="game-link__info"><span class="game-link__label">Игра № 6</span><h3 class="game-link__title">Генератор<br> случайных<br> цветов</h3></div>
-            </a>
-          </li>
-        </ol>
-      </div>
-    </section>
+        <section class="top center">
+            <h1 class="top__heading">Добро пожаловать<br> на мой сайт мини-игр</h1>
+            <p class="top__text">Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай
+                <strong>«Поехали!»</strong> и <strong>приступай</strong>.
+            </p>
+            <button class="top__button" id="startButton" type="button">Поехали!</button>
+            <div class="top__animatedstrip">
+                <div class="top__animatedstrip-box">
+                    <span class="top__animatedstrip-label">Викторина</span>
+                    <span class="top__animatedstrip-label">угадай число</span>
+                    <span class="top__animatedstrip-label">Переверни текст</span>
+                    <span class="top__animatedstrip-label">Простая арифметика</span>
+                    <span class="top__animatedstrip-label">Камень, ножницы, бумага</span>
+                    <span class="top__animatedstrip-label">Генератор случайных цветов</span>
+                </div>
+            </div>
+        </section>
+        <section class="main__games center" id="gamesSection">
+            <div class="main__games-enter">
+                <h2 class="main__games-heading">Об играх</h2>
+                <p class="main__games-text">В моей коллекции представлено 6 игр на разные темы. Игры несложные — в них
+                    может поиграть каждый.
+                    Все игры доступны для пользования.</p>
+            </div>
 
-    <section class="mini-games" id="mini-games" aria-labelledby="mini-games-title">
-      <div class="mini-games__inner">
-        <h2 class="mini-games__title" id="mini-games-title">Мини-игры</h2>
-        <div class="mini-games__list">
-          <article class="mini-game mini-game--number" id="game-number">
-            <img class="mini-game__art" src="assets/number-game.png" width="378" height="314" alt="">
-            <div class="mini-game__body"><h3 class="mini-game__title">Угадай число</h3><p class="mini-game__description">Попробуй угадать число, которое загадал компьютер.</p><button class="mini-game__button" type="button" data-game="number">Играть!</button></div>
-          </article>
-          <article class="mini-game mini-game--math" id="game-math">
-            <img class="mini-game__art" src="assets/math-game.png" width="378" height="314" alt="">
-            <div class="mini-game__body"><h3 class="mini-game__title">Простая арифметика</h3><p class="mini-game__description">Реши несколько простых арифметических задач.</p><button class="mini-game__button" type="button" data-game="math">Играть!</button></div>
-          </article>
-          <article class="mini-game mini-game--reverse" id="game-reverse">
-            <img class="mini-game__art" src="assets/word-flip.png" width="378" height="314" alt="">
-            <div class="mini-game__body"><h3 class="mini-game__title">Переверни текст</h3><p class="mini-game__description">Введи текст, а компьютер перевернёт его.</p><button class="mini-game__button" type="button" data-game="reverse">Играть!</button></div>
-          </article>
-          <article class="mini-game mini-game--hands" id="game-hands">
-            <img class="mini-game__art" src="assets/hand-game.png" width="378" height="314" alt="">
-            <div class="mini-game__body"><h3 class="mini-game__title">Камень, ножницы, бумага</h3><p class="mini-game__description">Сыграй с компьютером в знакомую игру.</p><button class="mini-game__button" type="button" data-game="hands">Играть!</button></div>
-          </article>
-          <article class="mini-game mini-game--quiz" id="game-quiz">
-            <img class="mini-game__art" src="assets/quick-quiz.png" width="378" height="314" alt="">
-            <div class="mini-game__body"><h3 class="mini-game__title">Простая викторина</h3><p class="mini-game__description">Ответь на вопросы и проверь свои знания.</p><button class="mini-game__button" type="button" data-game="quiz">Играть!</button></div>
-          </article>
-          <article class="mini-game mini-game--color" id="game-color">
-            <img class="mini-game__art" src="assets/color-game.png" width="378" height="314" alt="">
-            <div class="mini-game__body"><h3 class="mini-game__title">Генератор случайных цветов</h3><p class="mini-game__description">Сгенерируй случайный цвет и его код.</p><button class="mini-game__button" type="button" data-game="color">Играть!</button></div>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="footer"><p class="footer__text">Все права защищены.</p></footer>
-  <script src="hw-5.js" defer></script>
+            <div class="main__games-content">
+                <div class="main__games-content-altered">
+                    <a href="#guess_a_number" class="main__games-item main__games-item_altered">
+
+                        <img class="main__games-img" src="assets/number-game.png" alt="">
+
+                        <div class="main__games-itemname">
+                            <p class="main__games-itemtext">Игра № 1</p>
+                            <h3 class="main__games-itemlabel">Угадай число</h3>
+                        </div>
+                    </a>
+                    <a href="#rock_paper_scissors" class="main__games-item main__games-item_altered">
+                        <img class="main__games-img" src="assets/hand-game.png" alt="">
+
+                        <div class="main__games-itemname">
+                            <p class="main__games-itemtext">Игра № 4</p>
+                            <h3 class="main__games-itemlabel">Камень, ножницы,<br> бумага</h3>
+                        </div>
+                    </a>
+                </div>
+                <div class="main__games-content-altered">
+                    <a href="#simple_arithmetic" class="main__games-item main__games-item_altered">
+                        <img class="main__games-img" src="assets/math-game.png" alt="">
+                        <div class="main__games-itemname">
+                            <p class="main__games-itemtext">Игра № 2</p>
+                            <h3 class="main__games-itemlabel">Простая арифметика</h3>
+                        </div>
+                    </a>
+                    <a href="#quiz" class="main__games-item main__games-item_altered">
+                        <img class="main__games-img" src="assets/quick-quiz.png" alt="">
+                        <div class="main__games-itemname">
+                            <p class="main__games-itemtext">Игра № 5</p>
+                            <h3 class="main__games-itemlabel">Простая викторина</h3>
+                        </div>
+                    </a>
+                </div>
+                <div class="main__games-content-altered">
+                    <a href="#text" class="main__games-item main__games-item_altered">
+                        <img class="main__games-img" src="assets/word-flip.png" alt="">
+                        <div class="main__games-itemname">
+                            <p class="main__games-itemtext">Игра № 3</p>
+                            <h3 class="main__games-itemlabel">Переверни текст</h3>
+                        </div>
+                    </a>
+                    <a href="#color_generator" class="main__games-item main__games-item_altered">
+                        <img class="main__games-img" src="assets/color-game.png" alt="">
+                        <div class="main__games-itemname">
+                            <p class="main__games-itemtext">Игра № 6</p>
+                            <h3 class="main__games-itemlabel">Генератор случайных цветов</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+        <section class="minigames center" id="minigames">
+            <h2 class="minigames__heading">Мини-игры</h2>
+            <div class="minigames__box">
+                <article class="minigames__item" id="guess_a_number">
+                    <img class="minigames__img" src="assets/number-game.png" alt="">
+                    <div class="minigames__item-content">
+                        <h3 class="minigames__content-label">Угадай число</h3>
+                        <p class="main__games-text main__games-text_altered">Попробуй угадать случайное<br> число от 1
+                            до 100.</p>
+                        <button class="minigames__content-button" type="button" data-game="guess">Играть!</button>
+                    </div>
+                </article>
+                <article class="minigames__item minigames__item_altered" id="simple_arithmetic">
+                    <img class="minigames__img" src="assets/math-game.png" alt="">
+                    <div class="minigames__item-content">
+                        <h3 class="minigames__content-label">Простая арифметика</h3>
+                        <p class="main__games-text main__games-text_altered">Попробуй решить простые арифметические
+                            задачи.</p>
+                        <button class="minigames__content-button" type="button" data-game="arithmetic">Играть!</button>
+                    </div>
+                </article>
+                <article class="minigames__item" id="text">
+                    <img class="minigames__img" src="assets/word-flip.png" alt="">
+                    <div class="minigames__item-content">
+                        <h3 class="minigames__content-label">Переверни текст</h3>
+                        <p class="main__games-text main__games-text_altered">Попробуй ввести текст, который<br> будет
+                            перевернут.</p>
+                        <button class="minigames__content-button" type="button" data-game="text">Играть!</button>
+                    </div>
+                </article>
+                <article class="minigames__item minigames__item_altered" id="quiz">
+                    <img class="minigames__img" src="assets/quick-quiz.png" alt="">
+                    <div class="minigames__item-content">
+                        <h3 class="minigames__content-label">Викторина</h3>
+                        <p class="main__games-text main__games-text_altered">Отвечай на вопросы викторины с вариантами
+                            ответов.</p>
+                        <button class="minigames__content-button" type="button" data-game="quiz">Играть!</button>
+                    </div>
+                </article>
+                <article class="minigames__item" id="rock_paper_scissors">
+                    <img class="minigames__img" src="assets/hand-game.png" alt="">
+                    <div class="minigames__item-content">
+                        <h3 class="minigames__content-label">Камень,<br> ножницы,<br> бумага</h3>
+                        <p class="main__games-text main__games-text_altered">Сыграй в популярную игру<br> против
+                            компьютера.</p>
+                        <button class="minigames__content-button" type="button" data-game="hands">Играть!</button>
+                    </div>
+                </article>
+
+                <article class="minigames__item minigames__item_altered" id="color_generator">
+                    <img class="minigames__img" src="assets/color-game.png" alt="">
+                    <div class="minigames__item-content">
+                        <h3 class="minigames__content-label">Генератор<br> случайных<br> цветов</h3>
+                        <p class="main__games-text main__games-text_altered">Игра, в которой при клике на кнопку фон
+                            страницы меняется на случайный.</p>
+                        <button class="minigames__content-button" id="click_button" type="button"
+                            data-game="color">Играть!</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <footer class="footer center">
+            <p class="footer__text">Все права защищены.</p>
+        </footer>
+
+    </main>
+
+    <script src="quiz-game.js" defer></script>
+    <script src="hw-6-games.js" defer></script>
+    <script src="hw-7-game.js" defer></script>
+
 </body>
+
 </html>
